@@ -5,7 +5,7 @@ import { connection } from "./constants";
 const PUMP_AMM_PROGRAM_ID: PublicKey = new PublicKey('pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA');
 const WSOL_TOKEN_ACCOUNT: PublicKey = new PublicKey('So11111111111111111111111111111111111111112');
 const program = new Program(IDL, {
-    connection,
+    connect.
   });
 
   interface Pool {
